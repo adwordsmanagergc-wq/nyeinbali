@@ -9,26 +9,29 @@
       "party",
       "beach-club"
     ],
-    "price_from": 290,
-    "price_text": "IDR 3,600,000 two-day GA, second release (about $290 AUD); VIP IDR 10,000,000",
+    "price_from": 145,
+    "price_text": "30 Dec IDR 1,800,000; 31 Dec IDR 2,975,000 (about $240 AUD); both days IDR 4,000,000; VIP daybeds almost sold out",
     "time": "30–31 Dec; NYE doors 2:00pm – 2:00am (no entry after midnight)",
     "includes": [
-      "Two-day pass for 30 and 31 December (single-day tickets not sold)",
-      "Announced so far: Major Lazer Soundsystem and CYRIL (30 Dec), The Temper Trap DJ set (31 Dec), more TBA",
+      "Single-day (30 or 31 Dec) or two-day passes",
+      "30 Dec: Major Lazer Soundsystem, Diplo sunset set, CYRIL",
+      "31 Dec: Tame Impala headline, Gordo, Elderbrook, The Temper Trap DJ set",
       "Beach party, pools and multiple bars",
-      "Midnight fireworks and drone show",
-      "VIP: priority entry, welcome drink, canapés and table service"
+      "Midnight fireworks and drone show"
     ],
     "fireworks": "Fireworks + drone show at midnight",
     "age": "18+",
     "url": "https://nye2026.finnsbeachclub.com/",
     "featured": true,
-    "blurb": "Bali's biggest NYE ticket, now a two-day beach festival on Berawa Beach. It sells out every year, so book the release you can get."
+    "blurb": "Bali's biggest NYE ticket, now a two-day beach festival on Berawa Beach. It sells out every year, so book the release you can get.",
+    "email": "reservations@finnsbeachclub.com",
+    "phone": "+62 361 844 6327",
+    "whatsapp": ""
   },
   {
     "slug": "atlas-beach-club-nye-quavo",
     "name": "Atlas Beach Club NYE with Quavo",
-    "venue": "Atlas Beach Fest, Jl. Pantai Berawa",
+    "venue": "Atlas Beach Club, Jl. Pantai Berawa No.88",
     "suburb": "Berawa",
     "area": "Canggu",
     "categories": [
@@ -36,9 +39,9 @@
       "beach-club",
       "budget"
     ],
-    "price_from": 120,
-    "price_text": "From IDR 1,500,000 GA, early bird (about $120 AUD); daybeds and sofas extra",
-    "time": "Gates 1:00pm, countdown at midnight",
+    "price_from": 140,
+    "price_text": "GA IDR 1,750,000 (about $140 AUD); sofas and daybeds up to IDR 50,000,000; Super Club after-party ticketed separately",
+    "time": "1:00pm – 2:00am; Atlas Super Club after-party late",
     "includes": [
       "Live performance by Quavo",
       "Huge beachfront super club with multiple pools",
@@ -47,10 +50,13 @@
       "Daybed and sofa packages (mostly F&B credit)"
     ],
     "fireworks": "Midnight fireworks on site",
-    "age": "16+ (check ticket terms)",
+    "age": "16+",
     "url": "https://atlasbeachfest.com/",
     "featured": true,
-    "blurb": "One of the world's largest beach clubs goes big for NYE 2026 with a live set from Quavo on Berawa Beach."
+    "blurb": "One of the world's largest beach clubs goes big for NYE 2026 with a live set from Quavo on Berawa Beach.",
+    "email": "",
+    "whatsapp": "+62 811 1908 2168",
+    "phone": ""
   },
   {
     "slug": "la-brisa-new-years-eve",
@@ -62,20 +68,23 @@
       "party",
       "beach-club"
     ],
-    "price_from": null,
-    "price_text": "TBA. 2026 tickets not yet published",
-    "time": "Afternoon into late (TBC)",
+    "price_from": 100,
+    "price_text": "GA IDR 1,250,000 (about $100 AUD); sofa for 5–6 IDR 25,000,000",
+    "time": "From 9:00pm until late",
     "includes": [
-      "International and local DJs",
-      "Driftwood beach club right on Echo Beach",
-      "Cocktails and bites",
-      "Fireworks at midnight"
+      "Enzo Siragusa, Seb Zito, Marlie, GECO and Dialect",
+      "Oceanfront party on Echo Beach",
+      "Ticket-only entry",
+      "Midnight countdown"
     ],
     "fireworks": "Midnight fireworks on site",
-    "age": "Check with venue",
-    "url": "https://labrisa-bali.com/",
+    "age": "21+",
+    "url": "https://megatix.co.id/events/la-brisa-new-years-eve-2026",
     "featured": false,
-    "blurb": "The boho, salvaged-timber beach club at Echo Beach throws one of Canggu's most photogenic NYE parties. 2026 details to come."
+    "blurb": "The boho, reclaimed-boat beach club on Echo Beach throws a house and techno NYE led by FUSE founder Enzo Siragusa.",
+    "email": "bookings@labrisa-bali.com",
+    "whatsapp": "+62 811 3946 666",
+    "phone": ""
   },
   {
     "slug": "cafe-del-mar-bali-nye",
@@ -88,23 +97,26 @@
       "beach-club"
     ],
     "price_from": null,
-    "price_text": "TBA. 2025 headliner was Dash Berlin",
-    "time": "Afternoon into late (TBC)",
+    "price_text": "Early entry and GA on sale; VIP booths extra (check current release)",
+    "time": "4:00pm – 2:00am",
     "includes": [
-      "Big-name DJ headliner (2025: Dash Berlin)",
+      "Fredo, Tion Wayne, Steel Banglez and DJ Discretion",
       "Mediterranean-style beachfront club with a large pool",
-      "Sunset sessions into the countdown",
-      "Daybeds and VIP tables"
+      "Smart casual dress code",
+      "Midnight countdown"
     ],
     "fireworks": "Midnight fireworks (TBC)",
     "age": "Check with venue",
     "url": "https://www.cafedelmarbali.co.id/",
     "featured": false,
-    "blurb": "Ibiza's famous sunset brand on Batu Bolong Beach, with a headline DJ for the countdown. 2026 lineup not yet announced."
+    "blurb": "Ibiza's sunset brand on Batu Bolong goes UK rap for NYE 2026, with Fredo and Tion Wayne headlining.",
+    "email": "reservations@cafedelmarbali.co.id",
+    "whatsapp": "+62 811 3811 8181",
+    "phone": ""
   },
   {
     "slug": "como-uma-canggu-nye-dinner",
-    "name": "COMO Uma Canggu NYE Dinner",
+    "name": "COMO Canggu Fire and Sea NYE Dinner",
     "venue": "COMO Beach Club, COMO Uma Canggu",
     "suburb": "Canggu",
     "area": "Canggu",
@@ -113,24 +125,27 @@
       "beach-club",
       "budget"
     ],
-    "price_from": 80,
-    "price_text": "IDR 1,000,000++ dinner only (about $80 AUD); IDR 1,800,000++ with drinks (2025 price, 2026 TBC)",
-    "time": "Evening (TBC)",
+    "price_from": 130,
+    "price_text": "Dinner from IDR 1,600,000++ incl. sparkling welcome (about $130 AUD); countdown tables for four from IDR 2,750,000++",
+    "time": "Golden hour from 5:00pm; dinner from 7:00pm; countdown party until 1:00am",
     "includes": [
-      "Baliwood-inspired themed dinner",
-      "Coastal menu",
-      "Entertainment through the evening",
-      "Optional beverage package"
+      "Fire and Sea sharing dinner at COMO Beach Club",
+      "DJ with live sax and percussion",
+      "Balinese fire show",
+      "Beachfront countdown"
     ],
     "fireworks": "Views of nearby beach displays",
     "age": "All ages (check with venue)",
     "url": "https://www.comohotels.com/umacanggu",
     "featured": false,
-    "blurb": "A dressed-up, Bollywood-meets-Bali dinner at COMO's beach club, a calmer alternative to the Berawa mega parties."
+    "blurb": "A sharing-style fire and seafood dinner at COMO's Echo Beach club, then a beachfront countdown. Calmer than Berawa.",
+    "phone": "+62 361 620 2228",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "holiday-inn-canggu-nye-buffet",
-    "name": "Holiday Inn Canggu Festive NYE Buffet",
+    "name": "Holiday Inn Canggu Festive Dinner",
     "venue": "Roomah Restaurant, Holiday Inn Resort Bali Canggu",
     "suburb": "Canggu",
     "area": "Canggu",
@@ -139,20 +154,23 @@
       "family",
       "budget"
     ],
-    "price_from": 35,
-    "price_text": "IDR 455,000++ early booking (about $35 AUD); kids under 12 eat free (2025 price, 2026 TBC)",
-    "time": "6:00pm – 10:00pm, then rooftop countdown",
+    "price_from": 65,
+    "price_text": "ROOMAH four-course festive dinner IDR 790,000++ (about $65 AUD); kids 12 and under eat free from the kids' menu",
+    "time": "Evening (runs 23 Dec – 1 Jan)",
     "includes": [
-      "All-you-can-eat Indonesian and international buffet",
-      "Sushi and oyster bar, carving station",
-      "Children under 12 eat free with parents",
-      "Rooftop infinity-pool bar countdown with ocean views"
+      "Four-course festive set menu at ROOMAH",
+      "Rijsttafel for two option (IDR 750,000++)",
+      "Kids eat free from the kids' menu",
+      "Pirate treasure hunt for kids"
     ],
     "fireworks": "Views of coastline displays",
     "age": "All ages",
     "url": "https://canggu.holidayinnresorts.com/",
     "featured": false,
-    "blurb": "Excellent-value family buffet in Canggu, with kids eating free and a rooftop countdown afterwards."
+    "blurb": "Excellent-value family buffet in Canggu, with kids eating free and a rooftop countdown afterwards.",
+    "whatsapp": "+62 811 3831 4671",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "potato-head-new-years-eve",
@@ -164,20 +182,23 @@
       "party",
       "beach-club"
     ],
-    "price_from": null,
-    "price_text": "TBA. 2025 tickets sold in tiers via Potato Head",
-    "time": "4:00pm – 2:00am (2025 timing)",
+    "price_from": 130,
+    "price_text": "GA IDR 1,650,000, final release (about $130 AUD); daybeds IDR 30,000,000 – 85,000,000",
+    "time": "4:00pm – 2:00am; Klymax 11:00pm – 5:00am",
     "includes": [
-      "Day-to-night beach party with an extended dancefloor",
-      "Leftfield house and disco DJ lineup (2025: Job Jobse, Shanti Celeste, Leon Vynehall)",
-      "After-party at Klymax Discotheque",
-      "Iconic oceanfront lawn and pool"
+      "The Avalanches (DJ set), Danilo Plessow (MCDE), Dita, Dea and Kiwed",
+      "Six musical worlds on a new stage",
+      "Gero all-night set at Klymax (separate ticket)",
+      "Midnight on the beach"
     ],
     "fireworks": "Seminyak Beach displays",
     "age": "18+",
-    "url": "https://seminyak.potatohead.co/",
+    "url": "https://megatix.co.id/events/potato-head-nye",
     "featured": true,
-    "blurb": "Seminyak's creative beach club does NYE with a serious DJ lineup and an after-party at its own disco, Klymax."
+    "blurb": "Seminyak's creative beach club does NYE with a serious DJ lineup and an after-party at its own disco, Klymax.",
+    "phone": "+62 361 620 7979",
+    "email": "info@ptthead.com",
+    "whatsapp": ""
   },
   {
     "slug": "ku-de-ta-new-years-eve",
@@ -188,26 +209,30 @@
     "categories": [
       "party",
       "beach-club",
-      "dining"
+      "dining",
+      "budget"
     ],
-    "price_from": null,
-    "price_text": "TBA. Packages usually released in Q4",
-    "time": "6:00pm – 3:00am (last year's timing)",
+    "price_from": 20,
+    "price_text": "Free before 8pm, then IDR 255,000 presale (about $20 AUD); early dinner IDR 500,000; late dinner IDR 1,750,000 incl. party; daybeds from IDR 10,000,000",
+    "time": "6:00pm – 2:00am",
     "includes": [
-      "Beachfront party with live acts and resident DJs",
-      "NYE dinner service",
-      "Midnight fireworks over Seminyak Beach",
-      "Daybeds and tables"
+      "Matt Caseli plus Loco, Se/Rio and residents",
+      "Early (6–8pm) or late (from 8:30pm) NYE dinner",
+      "Midnight fireworks on the beach",
+      "Daybed and sunset box packages"
     ],
     "fireworks": "Midnight fireworks on site",
-    "age": "Check with venue",
-    "url": "https://kudeta.com/",
+    "age": "17+",
+    "url": "https://megatix.co.id/events/KUDETA-NYE-2026",
     "featured": false,
-    "blurb": "The original Seminyak beach club, with a dinner-then-dance NYE right on the sand. 2026 packages not yet published."
+    "blurb": "The original Seminyak beach club, free before 8pm and cheap after, with Matt Caseli and fireworks on the sand.",
+    "email": "reservations@kudeta.com",
+    "phone": "+62 361 736 969",
+    "whatsapp": ""
   },
   {
     "slug": "w-bali-seminyak-nye-party",
-    "name": "W Bali Seminyak NYE Party",
+    "name": "W Bali NYE at Alunê & The Deck",
     "venue": "WET Deck & W Lounge, W Bali Seminyak",
     "suburb": "Seminyak",
     "area": "Seminyak",
@@ -216,21 +241,23 @@
       "beach-club",
       "budget"
     ],
-    "price_from": 55,
-    "price_text": "Early bird IDR 700,000 incl IDR 300,000 F&B credit (about $55 AUD); door IDR 1,700,000; dinners from IDR 3,800,000++ (2025 prices, 2026 TBC)",
-    "time": "Evening until late",
+    "price_from": 45,
+    "price_text": "Party early bird IDR 550,000++ incl. IDR 200,000 credit (about $45 AUD); on the day IDR 1,200,000++; dinners from IDR 3,199,000++",
+    "time": "Party from 6:00pm",
     "includes": [
-      "Headline house DJ (2025: David Penn) plus residents",
-      "Early-bird ticket includes IDR 300,000 food and drink credit",
-      "Fireworks at midnight",
-      "Table packages from IDR 15,000,000",
-      "Separate NYE dinner at Starfish Bloo and FIRE"
+      "CASSIMM, Piem and Sergio Cucalón",
+      "Early-bird ticket includes IDR 200,000 food and drink credit",
+      "Starfish Bloo buffet or FIRE dinner options",
+      "Beachfront countdown"
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "18+",
     "url": "https://www.woobarbali.com/",
     "featured": false,
-    "blurb": "W's beachfront pool deck turns into a house-music party for the countdown, with a sit-down dinner option first."
+    "blurb": "W's beachfront pool deck turns into a house-music party for the countdown, with a sit-down dinner option first.",
+    "phone": "+62 361 3000 106",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "oberoi-bali-nye-gala-dinner",
@@ -257,7 +284,10 @@
     "age": "All ages (check with venue)",
     "url": "https://www.oberoihotels.com/hotels-in-bali/",
     "featured": false,
-    "blurb": "A classic, elegant beachfront gala at one of Seminyak's oldest resorts, which has hosted NYE for over four decades."
+    "blurb": "A classic, elegant beachfront gala at one of Seminyak's oldest resorts, which has hosted NYE for over four decades.",
+    "email": "concierge.tobi@oberoihotels.com",
+    "whatsapp": "+62 812 382 3957",
+    "phone": "+62 361 730 361"
   },
   {
     "slug": "hotel-indigo-seminyak-nye-dinner",
@@ -271,21 +301,22 @@
       "budget",
       "beach-club"
     ],
-    "price_from": 105,
-    "price_text": "IDR 1,300,000++ (about $105 AUD); kids 6–11 half price (2025 price, 2026 TBC)",
-    "time": "6:30pm – 11:00pm",
+    "price_from": 120,
+    "price_text": "IDR 1,499,000++ (about $120 AUD); kids 6–11 IDR 749,500++",
+    "time": "Dinner from 6:30pm; SugarSand countdown from 11:30pm",
     "includes": [
-      "Five-course beachfront dinner at SugarSand, or international buffet at Makase",
-      "Welcome drink and soft drink",
-      "Live DJ or band, hula and fire dance",
-      "Kids' and vegetarian menus",
-      "Tropical countdown celebration"
+      "Multi-course beachfront dinner at SugarSand, or buffet at Makase",
+      "Live band and fire dance",
+      "Countdown party at SugarSand"
     ],
     "fireworks": "Seminyak Beach displays",
     "age": "All ages",
     "url": "https://seminyak.hotelindigo.com/en",
     "featured": false,
-    "blurb": "Two good-value NYE dinners on Seminyak Beach with half-price kids, ideal for families staying in town."
+    "blurb": "Two good-value NYE dinners on Seminyak Beach with half-price kids, ideal for families staying in town.",
+    "whatsapp": "+62 822 3315 7226",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "motel-mexicola-nye",
@@ -297,24 +328,27 @@
       "party",
       "dining"
     ],
-    "price_from": null,
-    "price_text": "TBA. 2025 tickets sold via Megatix",
-    "time": "7:00pm – 1:00am (2025 timing)",
+    "price_from": 120,
+    "price_text": "IDR 1,500,000 (about $120 AUD); VIP tables extra",
+    "time": "7:00pm until late; unlimited food and drink 7:00pm – midnight",
     "includes": [
-      "Five hours of unlimited tacos, cocktails, beer and wine",
-      "DJs and Mexicola's famous fiesta atmosphere",
+      "Five hours of unlimited tacos, margaritas, cocktails, beer and wine",
+      "'Balexico' party with DJs",
       "VIP table packages",
       "Separate parties at the Seminyak, Canggu and Uluwatu venues"
     ],
     "fireworks": "Not advertised",
     "age": "18+",
-    "url": "https://motelmexicola.info/",
+    "url": "https://linktr.ee/motelmexicolanye2026",
     "featured": false,
-    "blurb": "Five hours of free-flow tacos and margaritas, then a loud countdown. One of Bali's most fun-for-the-price NYE nights."
+    "blurb": "Five hours of free-flow tacos and margaritas, then a loud countdown. One of Bali's most fun-for-the-price NYE nights.",
+    "email": "",
+    "whatsapp": "+62 811 3960 5688",
+    "phone": ""
   },
   {
     "slug": "holiday-inn-baruna-nye",
-    "name": "Holiday Inn Baruna 'Sparkling Treasure' NYE",
+    "name": "Holiday Inn Baruna Golden Horizon NYE",
     "venue": "Holiday Inn Resort Baruna Bali, Tuban",
     "suburb": "Tuban",
     "area": "Kuta & Legian",
@@ -323,24 +357,27 @@
       "family",
       "budget"
     ],
-    "price_from": 120,
-    "price_text": "IDR 1,500,000 (about $120 AUD); 30% off early booking (2025 price, 2026 TBC)",
-    "time": "Evening dinner, then countdown",
+    "price_from": 85,
+    "price_text": "IDR 1,500,000 (early bird IDR 1,050,000 net by 10 Dec, about $85 AUD); kids 6–12 half price, under 6 free",
+    "time": "Buffet 6:00pm – 10:30pm; celebration 11:00pm – 1:00am",
     "includes": [
-      "Pirate-themed Caribbean and Indian dinner",
-      "Balinese dance",
-      "Countdown on the beachfront lawn with DJ, games and treasure hunts",
-      "Fireworks over the ocean"
+      "Golden Horizon buffet dinner",
+      "DJ and live band",
+      "Door prizes",
+      "Midnight fireworks"
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "All ages",
     "url": "https://barunabali.holidayinnresorts.com/",
     "featured": false,
-    "blurb": "A playful pirate-themed dinner and beachfront countdown near the airport. Easy for families and late arrivals."
+    "blurb": "A family buffet and beachfront countdown near the airport, with kids half price.",
+    "whatsapp": "+62 811 3811 8880",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "padma-legian-poolside-countdown",
-    "name": "Padma Resort Legian NYE Countdown",
+    "name": "Padma Legian Celestial Countdown",
     "venue": "Padma Resort Legian, Jl. Padma",
     "suburb": "Legian",
     "area": "Kuta & Legian",
@@ -351,19 +388,22 @@
       "budget"
     ],
     "price_from": 10,
-    "price_text": "Poolside countdown IDR 100,000 nett incl a drink (about $10 AUD); buffet dinner IDR 2,000,000+ (2025 prices, 2026 TBC)",
-    "time": "Dinner 7:00pm – 10:00pm; poolside from 8:00pm",
+    "price_text": "Poolside countdown IDR 100,000 nett incl. a drink (about $10 AUD); dinners IDR 1,300,000+ to 1,500,000+",
+    "time": "Dinners from 5:30pm; poolside countdown 8:00pm – 1:00am",
     "includes": [
-      "Infinity poolside countdown with live DJ, band and dance performances",
-      "One cocktail or small Bintang included",
-      "International buffet dinner at DONBIU (separate ticket)",
-      "Steps from Legian Beach fireworks"
+      "Infinity poolside countdown with one Bintang or cocktail",
+      "DONBIU buffet, SKAI woodfire dinner or TENKAI teppanyaki",
+      "Santa and foam party for kids",
+      "Fireworks"
     ],
     "fireworks": "Legian Beach displays",
     "age": "All ages",
     "url": "https://padmaresortlegian.com/",
     "featured": false,
-    "blurb": "One of the cheapest ways to welcome the new year in Legian: a poolside party for about the price of two drinks."
+    "blurb": "One of the cheapest ways to welcome the new year in Legian: a poolside party for about the price of two drinks.",
+    "whatsapp": "+62 811 3821 9512",
+    "phone": "+62 361 752 111",
+    "email": ""
   },
   {
     "slug": "savaya-nye-carl-cox",
@@ -376,7 +416,7 @@
       "clifftop"
     ],
     "price_from": 400,
-    "price_text": "IDR 5,000,000 GA (about $400 AUD); GA currently listed as sold out, tables by enquiry",
+    "price_text": "GA IDR 5,000,000 (about $400 AUD), sold out; tables by enquiry",
     "time": "Doors 9:00pm until after sunrise",
     "includes": [
       "Carl Cox b2b Nic Fanciulli sunrise set (from 3am)",
@@ -388,21 +428,23 @@
     "age": "21+ (ID required)",
     "url": "https://www.savaya.com/event-calendar/december-31-2026",
     "featured": true,
-    "blurb": "Bali's most famous clifftop club brings Carl Cox to play into the first sunrise of 2027. Strictly 21+."
+    "blurb": "Bali's most famous clifftop club brings Carl Cox to play into the first sunrise of 2027. Strictly 21+.",
+    "whatsapp": "+62 811 3099 0900",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "sundays-beach-club-nye",
-    "name": "Sundays Beach Club NYE",
+    "name": "Sundays Kaleidoscope NYE Beach Party",
     "venue": "Sundays Beach Club, Ungasan",
     "suburb": "Ungasan",
     "area": "Uluwatu & Bukit",
     "categories": [
       "party",
-      "beach-club",
-      "budget"
+      "beach-club"
     ],
-    "price_from": 120,
-    "price_text": "Beach club pass about IDR 1,500,000 (about $120 AUD); early-bird beds on sale",
+    "price_from": 180,
+    "price_text": "GA IDR 2,250,000 nett (about $180 AUD); VIP IDR 11,000,000 – 80,000,000 nett",
     "time": "From 4:00pm",
     "includes": [
       "White-sand cove reached by inclinator",
@@ -412,10 +454,13 @@
       "Early-bird wood-deck and sand-deck king and queen beds"
     ],
     "fireworks": "Midnight fireworks on site",
-    "age": "Check with venue",
+    "age": "18+",
     "url": "https://www.sundaysbeachclub.com/events-and-promotions/",
     "featured": true,
-    "blurb": "An all-white beach party in a hidden cove below the Ungasan cliffs, with fire dancers and fireworks over the water."
+    "blurb": "An all-white beach party in a hidden cove below the Ungasan cliffs, with fire dancers and fireworks over the water.",
+    "whatsapp": "+62 811 3830 6281",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "white-rock-beach-club-nye-2026",
@@ -428,20 +473,23 @@
       "beach-club",
       "budget"
     ],
-    "price_from": 15,
-    "price_text": "From IDR 182,000 standing (about $15 AUD); check current release",
-    "time": "3:00pm – 3:00am",
+    "price_from": 10,
+    "price_text": "Early-bird standing from IDR 150,000++ (about $10 AUD); daybeds through the venue",
+    "time": "Doors 1:00pm, music until 3:00am",
     "includes": [
-      "Eight DJ sets plus live sax and percussion",
-      "One drink included",
-      "Fireworks and pyro at midnight",
-      "Beachfront under the Melasti cliffs"
+      "Afternoon-to-3am DJ lineup with live sax and percussion",
+      "Wristband re-entry",
+      "Daybeds bookable with the venue",
+      "Fireworks over Melasti Beach"
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "Check with venue",
     "url": "https://whiterockbali.com/nye-2026/",
     "featured": false,
-    "blurb": "A big-value Melasti Beach party: a full afternoon-to-3am lineup for less than the cost of a dinner elsewhere."
+    "blurb": "A big-value Melasti Beach party: a full afternoon-to-3am lineup for less than the cost of a dinner elsewhere.",
+    "email": "info@whiterockbali.com",
+    "whatsapp": "+62 812 3000 3001",
+    "phone": "+62 361 2015 110"
   },
   {
     "slug": "single-fin-nye",
@@ -468,7 +516,10 @@
     "age": "18+ after dark (check with venue)",
     "url": "https://www.singlefinbali.com/event/",
     "featured": false,
-    "blurb": "The legendary surfers' bar on the Uluwatu cliffs. Get in early and free, and catch the last sunset of the year."
+    "blurb": "The legendary surfers' bar on the Uluwatu cliffs. Get in early and free, and catch the last sunset of the year.",
+    "email": "",
+    "whatsapp": "",
+    "phone": "+62 361 769 941"
   },
   {
     "slug": "ulu-cliffhouse-nye",
@@ -481,20 +532,23 @@
       "clifftop",
       "budget"
     ],
-    "price_from": 15,
-    "price_text": "Free guestlist until 8pm; tickets from IDR 200,000 early bird (about $15 AUD) (2025 prices, 2026 TBC)",
-    "time": "From 4:00pm",
+    "price_from": 30,
+    "price_text": "First release IDR 350,000 (about $30 AUD)",
+    "time": "4:00pm – 3:00am",
     "includes": [
-      "Resident and guest DJs",
-      "Fire dancers",
-      "Fireworks over the ocean at midnight",
-      "Tables available"
+      "KINDER headline set",
+      "Residents Colas, Economou, Julia Tipsy and Scotty Cal",
+      "Dinner at Cliffhouse Restaurant or burnt",
+      "Midnight fireworks over the ocean"
     ],
     "fireworks": "Clifftop fireworks at midnight",
-    "age": "18+",
+    "age": "Adults only",
     "url": "https://www.ulucliffhouse.com/",
     "featured": false,
-    "blurb": "A clifftop pool club with a party crowd, fire dancers and fireworks over the ocean, at a fraction of Savaya prices."
+    "blurb": "Australian sister duo KINDER lead the countdown at this adults-only clifftop club, with tickets from about $30.",
+    "email": "info@ulucliffhouse.com",
+    "whatsapp": "+62 811 3853 733",
+    "phone": ""
   },
   {
     "slug": "el-kabron-nye",
@@ -508,23 +562,26 @@
       "dining"
     ],
     "price_from": null,
-    "price_text": "TBA. 2025 headliner was Aaron Hibell",
-    "time": "Afternoon into night; arrive before sunset",
+    "price_text": "GA online (check current release)",
+    "time": "3:00pm until late; sunset show",
     "includes": [
+      "Techno Flower Party with Henri PFR",
       "Spanish clifftop restaurant and pool club",
-      "Headline DJ set (2025: Aaron Hibell, floral theme)",
-      "Cliffside dining",
-      "Countdown fireworks over the ocean"
+      "Floral dress code",
+      "Fireworks over the ocean"
     ],
     "fireworks": "Clifftop fireworks at midnight",
-    "age": "Check with venue",
-    "url": "https://elkabron.com/",
+    "age": "21+",
+    "url": "https://elkabron.com/nye",
     "featured": false,
-    "blurb": "Sunset paella and cava on the cliffs, then a headline DJ and fireworks over the ocean. 2026 details TBA."
+    "blurb": "A floral-themed clifftop party with Henri PFR, after sunset paella and cava above the ocean.",
+    "email": "info@elkabron.com",
+    "whatsapp": "+62 813 3723 5750",
+    "phone": ""
   },
   {
     "slug": "hatch-uluwatu-nye",
-    "name": "Hatch Uluwatu NYE",
+    "name": "Hatch NYE Block Party",
     "venue": "Hatch, Uluwatu",
     "suburb": "Uluwatu",
     "area": "Uluwatu & Bukit",
@@ -532,19 +589,22 @@
       "party"
     ],
     "price_from": null,
-    "price_text": "TBA. Sells out most years",
-    "time": "Night (TBC)",
+    "price_text": "Tickets online; capacity 2,000",
+    "time": "From 5:00pm",
     "includes": [
-      "Hip-hop blended with tech house, techno and trance",
-      "Big production and decor",
-      "Live performing arts",
-      "Midnight champagne toast"
+      "Stanton Warriors plus Degs, Naken and Pretty Liar",
+      "Four rooms: drum & bass, tech house & techno, open format, reggaeton & hip-hop",
+      "Mini-festival block party",
+      "Limited to 2,000 guests"
     ],
     "fireworks": "Not advertised",
     "age": "18+",
     "url": "https://hatchuluwatu.com/",
     "featured": false,
-    "blurb": "Uluwatu's party nightclub, known for big production and a hip-hop-meets-techno crowd. Tickets go fast."
+    "blurb": "Uluwatu's party nightclub, known for big production and a hip-hop-meets-techno crowd. Tickets go fast.",
+    "whatsapp": "+62 812 3784 9747",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "bvlgari-resort-bali-nye",
@@ -557,19 +617,23 @@
       "clifftop",
       "gala"
     ],
-    "price_from": 640,
-    "price_text": "IDR 8,000,000++ (about $640 AUD); Il Ristorante seven-course with wine IDR 10,000,000++ (2025 prices, 2026 TBC)",
-    "time": "From 6:00pm through the countdown",
+    "price_from": 720,
+    "price_text": "Il Ristorante degustation IDR 9,000,000++ (wine pairing +3,000,000++); The Pavilion IDR 9,000,000++ incl. drinks (about $720 AUD)",
+    "time": "Pavilion from 6:00pm; Il Ristorante from 7:00pm; countdown at The Bvlgari Bar",
     "includes": [
-      "Clifftop dinner experience with entertainment",
+      "Niko Romito degustation at Il Ristorante",
+      "Festive dinner and entertainment at The Pavilion",
       "Countdown at The Bvlgari Bar",
-      "Alternative: seven-course Italian menu by Niko Romito with wine pairing"
+      "160 metres above the ocean"
     ],
     "fireworks": "Clifftop views",
     "age": "Check with venue",
     "url": "https://www.bulgarihotels.com/en_US/bali",
     "featured": false,
-    "blurb": "The island's most exclusive NYE table, 160 metres above the ocean at Bvlgari's clifftop resort."
+    "blurb": "The island's most exclusive NYE table, 160 metres above the ocean at Bvlgari's clifftop resort.",
+    "phone": "+62 361 847 1000",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "six-senses-uluwatu-nye",
@@ -595,7 +659,10 @@
     "age": "Check with venue",
     "url": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/indonesia/uluwatu-bali/",
     "featured": false,
-    "blurb": "Two clifftop dinners to choose from, then a countdown with fire dance and lasers above the Indian Ocean."
+    "blurb": "Two clifftop dinners to choose from, then a countdown with fire dance and lasers above the Indian Ocean.",
+    "email": "reservations-uluwatu@sixsenses.com",
+    "whatsapp": "+62 823 3992 2381",
+    "phone": "+62 361 2090 300"
   },
   {
     "slug": "jumeirah-bali-akasa-nye",
@@ -610,24 +677,25 @@
       "clifftop"
     ],
     "price_from": 155,
-    "price_text": "Buffet IDR 1,950,000++ (kids 5–11 IDR 975,000++); Akasa set menu IDR 2,600,000++ (from about $155 AUD) (2025 prices, 2026 TBC)",
-    "time": "From 5:30pm",
+    "price_text": "Price on request (2026 menus published, prices not)",
+    "time": "Akasa: sunset and late sittings; Segaran buffet evening",
     "includes": [
-      "Akasa set menu with sunset DJ, dance performance and live band",
-      "Family buffet at Segaran Dining Terrace",
-      "Wine or champagne pairings available",
-      "Fireworks over the Indian Ocean at midnight",
-      "Formal dress at Akasa"
+      "Akasa five-course menu, two sittings",
+      "Segaran oceanfront buffet with live entertainment",
+      "Midnight countdown"
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "All ages (buffet); check for Akasa",
     "url": "https://www.jumeirah.com/en/stay/bali/jumeirah-bali/dining/akasa-restaurant",
     "featured": false,
-    "blurb": "A palace-style clifftop resort with a formal set menu at Akasa and a family buffet, both ending with ocean fireworks."
+    "blurb": "A palace-style clifftop resort with a formal set menu at Akasa and a family buffet, both ending with ocean fireworks.",
+    "phone": "+62 361 2015 000",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "karma-beach-seaside-nye",
-    "name": "Karma Beach Seaside NYE",
+    "name": "Karma by the Sea NYE",
     "venue": "Karma Beach, Karma Kandara",
     "suburb": "Ungasan",
     "area": "Uluwatu & Bukit",
@@ -636,21 +704,23 @@
       "beach-club",
       "family"
     ],
-    "price_from": 205,
-    "price_text": "IDR 2,550,000++ non-members (about $205 AUD); kids 9 and under IDR 820,000++ (2025 prices, 2026 TBC)",
-    "time": "From 7:00pm",
+    "price_from": 280,
+    "price_text": "IDR 3,500,000++ (about $280 AUD); members 30 points (child 5–12: 15 points)",
+    "time": "Canapés 8:00pm; dinner 9:00pm – midnight; survivors' breakfast from 4:00am",
     "includes": [
-      "International buffet on a private beach",
-      "DJ sets, magician and kids' entertainment",
-      "Beach bonfires",
-      "Fireworks at midnight",
-      "Clifftop Venetian masquerade gala at di Mare as an alternative"
+      "Global buffet and live cooking on a private beach",
+      "Theatre performances and DJ sets",
+      "Countdown on the sand",
+      "Breakfast at Sarang Lounge after midnight"
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "All ages",
     "url": "https://karmagroup.com/karma-beach/",
     "featured": false,
-    "blurb": "A private-cove beach party with bonfires and a magician for the kids, reached by funicular from the clifftop."
+    "blurb": "A private-cove beach party with bonfires and a magician for the kids, reached by funicular from the clifftop.",
+    "whatsapp": "+62 811 3830 5944",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "renaissance-uluwatu-nye",
@@ -663,25 +733,28 @@
       "party",
       "clifftop"
     ],
-    "price_from": 190,
-    "price_text": "From about IDR 2,350,000++ (about $190 AUD) based on 2025; 2026 price TBC",
-    "time": "Dinner 7:00pm – 11:00pm; party 11:00pm – late",
+    "price_from": 20,
+    "price_text": "Nusantara Soirée IDR 2,250,000++ (drinks +875,000++); Radiance Reloaded IDR 1,800,000++; R Bar countdown IDR 250,000++ – 300,000++ incl. a drink (from about $20 AUD)",
+    "time": "Dinners 7:00pm – 11:00pm; Reload The Beat countdown late",
     "includes": [
-      "Indonesian-inspired set-menu dinner with free-flow drinks",
-      "Live entertainment",
-      "'Reload the Beat' countdown at R Bar with a DJ",
-      "Clifftop fireworks"
+      "Nusantara Soirée five-course dinner at Double Ikat",
+      "Radiance Reloaded dinner at Clay Craft",
+      "Reload The Beat countdown at R Bar",
+      "Ocean Odyssey day party at Roosterfish Beach Club (IDR 250,000)"
     ],
     "fireworks": "Clifftop fireworks at midnight",
     "age": "Check with venue",
     "url": "https://event.marriott.com/dpsuw-renaissance-bali-uluwatu-resort-spa/events/badung/the-nusantara-soire",
     "featured": false,
-    "blurb": "A free-flow archipelago dinner followed by a clifftop DJ countdown and fireworks. Confirmed for 2026."
+    "blurb": "A free-flow archipelago dinner followed by a clifftop DJ countdown and fireworks. Confirmed for 2026.",
+    "phone": "+62 361 200 3588",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "anantara-uluwatu-nye",
-    "name": "Anantara Uluwatu NYE by the Cliff",
-    "venue": "360 Rooftop & Botol Biru, Anantara Uluwatu",
+    "name": "Svanata Uluwatu NYE by the Cliff",
+    "venue": "360 Rooftop & Botol Biru, Svanata Uluwatu (formerly Anantara)",
     "suburb": "Pecatu",
     "area": "Uluwatu & Bukit",
     "categories": [
@@ -689,8 +762,8 @@
       "rooftop",
       "clifftop"
     ],
-    "price_from": 125,
-    "price_text": "Botol Biru IDR 1,550,000++; 360 Rooftop IDR 2,150,000++ (from about $125 AUD); 25% off advance booking (2025 prices, 2026 TBC)",
+    "price_from": 150,
+    "price_text": "360 Rooftop buffet IDR 1,850,000++ (about $150 AUD); Botol Biru dinner IDR 1,950,000++",
     "time": "Dinner from 6:30pm; countdown 10:00pm – 1:00am",
     "includes": [
       "Four-course rooftop dinner or cliffside grill",
@@ -700,9 +773,12 @@
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "All ages (check with venue)",
-    "url": "https://www.anantara.com/en/uluwatu-bali",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
     "featured": false,
-    "blurb": "Rooftop or cliffside dinner, then a DJ countdown with fireworks at the edge of Impossibles Beach."
+    "blurb": "Rooftop or cliffside dinner, then a DJ countdown with fireworks at the edge of Impossibles Beach.",
+    "whatsapp": "+62 811 3995 048",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "oneeighty-the-edge-nye",
@@ -729,7 +805,10 @@
     "age": "Check with venue",
     "url": "https://oneeightybali.com/",
     "featured": false,
-    "blurb": "Spend the last afternoon of the year at Bali's most dramatic cliff-edge pool before moving on for the countdown."
+    "blurb": "Spend the last afternoon of the year at Bali's most dramatic cliff-edge pool before moving on for the countdown.",
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
   },
   {
     "slug": "ayana-bali-nye-countdown",
@@ -745,20 +824,22 @@
       "gala"
     ],
     "price_from": 125,
-    "price_text": "Dinners from IDR 1,550,000++ (about $125 AUD); ballroom buffet IDR 2,500,000++ (kids 4–11 IDR 1,250,000++)",
+    "price_text": "Dinners from IDR 1,550,000++ (about $125 AUD); Festive Everglow Gala IDR 2,500,000++ (kids 1,250,000++); Pesta Lobster IDR 6,000,000++",
     "time": "Dinners from 5:30pm; Rock Bar 4:00pm – 2:00am",
     "includes": [
-      "Grand Countdown at AYANA Center Core with live music, DJs and major fireworks",
-      "Rock Bar cliffside countdown (minimum spend)",
-      "Eight NYE dinners, from Karang (Indonesian) to KISIK lobster feast",
-      "Luna and UNIQUE rooftop countdowns",
-      "After Rock after-party (adults)"
+      "Festive Everglow Gala at AYANA Grand Ballroom",
+      "Ten-plus restaurant dinners (KISIK, Sami Sami, DAVA, Scusa and more)",
+      "Five countdown venues incl. Rock Bar and adults-only After Rock",
+      "Free sparkling wine at the countdown parties"
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "All ages (After Rock adults only)",
     "url": "https://www.ayana.com/bali/",
     "featured": true,
-    "blurb": "A whole resort of NYE options: famous Rock Bar, eight dinners and one of Jimbaran's biggest fireworks shows. Confirmed for 2026."
+    "blurb": "A whole resort of NYE options: famous Rock Bar, eight dinners and one of Jimbaran's biggest fireworks shows. Confirmed for 2026.",
+    "phone": "+62 361 702 222",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "raffles-bali-loloan-nye",
@@ -770,20 +851,23 @@
       "fine-dining",
       "dining"
     ],
-    "price_from": 520,
-    "price_text": "IDR 6,500,000++ non-residents (about $520 AUD) (2025 price, 2026 TBC)",
-    "time": "From 6:30pm",
+    "price_from": 480,
+    "price_text": "IDR 6,000,000++ (about $480 AUD)",
+    "time": "7:30pm – 2:00am",
     "includes": [
-      "Beachfront degustation with caviar, Boston lobster and foie gras",
-      "Half bottle of Louis Roederer Champagne per guest",
-      "Live entertainment",
-      "Jimbaran Bay views"
+      "Coastal Peruvian dinner at Loloan",
+      "Welcome cocktail",
+      "Dessert buffet",
+      "Live entertainment"
     ],
     "fireworks": "Jimbaran Bay displays",
     "age": "Check with venue",
     "url": "https://www.raffles.com/bali/festive/",
     "featured": false,
-    "blurb": "An intimate, champagne-included degustation on a secluded Jimbaran beach. One of Bali's most luxurious NYE tables."
+    "blurb": "An intimate coastal Peruvian dinner on a secluded Jimbaran beach that runs until 2am.",
+    "whatsapp": "+62 811 3830 5150",
+    "email": "",
+    "phone": ""
   },
   {
     "slug": "sofitel-nusa-dua-la-nuit-midnight-in-paris",
@@ -797,7 +881,7 @@
       "fine-dining"
     ],
     "price_from": 360,
-    "price_text": "Early bird IDR 4,500,000++ if paid by 31 Oct (about $360 AUD); then IDR 5,000,000++; teens IDR 2,500,000++",
+    "price_text": "IDR 5,000,000++ adults (about $400 AUD); teens 13–17 IDR 2,500,000++; Cucina or Kwee Zeen dinner from IDR 1,800,000++",
     "time": "8:00pm – midnight, after-party until 2:00am",
     "includes": [
       "Five-course dinner with free-flow drinks",
@@ -810,7 +894,10 @@
     "age": "13+ (teen pricing 13–17)",
     "url": "https://sofitel.accor.com/en/hotels/9078/offers/festive-season.html",
     "featured": true,
-    "blurb": "A Paris-themed free-flow gala with a live diva, fire dancers and fireworks. 2026 confirmed, with an early-bird deal until 31 October."
+    "blurb": "A Paris-themed free-flow gala with a live diva, fire dancers and fireworks. 2026 confirmed, with an early-bird deal until 31 October.",
+    "whatsapp": "+62 811 3830 5954",
+    "phone": "+62 361 849 2888",
+    "email": ""
   },
   {
     "slug": "courtyard-nusa-dua-nye-countdown",
@@ -837,7 +924,10 @@
     "age": "All ages",
     "url": "https://www.marriott.com/en-us/hotels/dpscy-courtyard-bali-nusa-dua-resort/overview/",
     "featured": false,
-    "blurb": "Free-flow drinks and a DJ countdown at a family-friendly price, with kids under 12 free for the party. Confirmed for 2026."
+    "blurb": "Free-flow drinks and a DJ countdown at a family-friendly price, with kids under 12 free for the party. Confirmed for 2026.",
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
   },
   {
     "slug": "apurva-kempinski-nye-gala",
@@ -851,21 +941,23 @@
       "family",
       "rooftop"
     ],
-    "price_from": 120,
-    "price_text": "Rooftop party IDR 1,500,000++ (about $120 AUD); gala IDR 4,888,000++ (kids 6–12 IDR 2,700,000++) (2025 prices, 2026 TBC)",
-    "time": "Gala from 7:30pm; rooftop from 9:00pm",
+    "price_from": 400,
+    "price_text": "Grandeur Gala IDR 5,002,027++ (about $400 AUD); kids 6–12 IDR 2,700,000++; L'Atelier party 5:00pm – 3:00am",
+    "time": "Gala from 7:00pm; L'Atelier party 5:00pm – 3:00am",
     "includes": [
-      "Gala dinner in the open-air Pendopo with performances from across Indonesia",
-      "Glass of champagne",
-      "L'Atelier rooftop party with free-flow cocktails, wine and canapés",
-      "Fireworks viewing",
-      "Other dinners: Koral aquarium degustation, Izakaya by Oku, Reef Beach Club BBQ"
+      "Gala dinner and show closing the 'Powerful Indonesia' year",
+      "Glass of Champagne",
+      "Cultural performances from across Indonesia",
+      "L'Atelier by Cyril Kongo NYE party"
     ],
     "fireworks": "Fireworks viewing from the rooftop",
     "age": "All ages (gala)",
     "url": "https://www.kempinski.com/en/the-apurva-kempinski-bali",
     "featured": false,
-    "blurb": "A theatrical gala in one of Bali's grandest open-air lobbies, or free-flow cocktails on the rooftop."
+    "blurb": "A theatrical gala in one of Bali's grandest open-air lobbies, or free-flow cocktails on the rooftop.",
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
   },
   {
     "slug": "westin-nusa-dua-celestial-tide",
@@ -878,24 +970,27 @@
       "dining",
       "family"
     ],
-    "price_from": 185,
-    "price_text": "IDR 2,300,000++ adults (about $185 AUD); kids IDR 1,150,000++ (2025 prices, 2026 TBC)",
-    "time": "Gala 7:30pm – 11:00pm; beachside bash 10:00pm – 2:00am",
+    "price_from": 200,
+    "price_text": "From IDR 2,500,000++ (about $200 AUD)",
+    "time": "Welcome drinks 5:00pm; buffet 7:00pm – 10:00pm; countdown 10:00pm – 2:00am",
     "includes": [
-      "Gala dinner with lobster and seafood",
-      "Live entertainment and midnight countdown",
-      "Beachside Bash with live DJ at IKAN",
-      "Indian NYE dinner at Ganesha Elite (from IDR 800,000++)"
+      "Celestial Tides Astral Edition beachfront buffet at Ikan",
+      "Live music and cultural shows",
+      "DJ and countdown into the early hours",
+      "Midnight fireworks"
     ],
     "fireworks": "Nusa Dua beach displays",
     "age": "All ages",
     "url": "https://www.marriott.com/en-us/hotels/dpswi-the-westin-resort-nusa-dua-bali/overview/",
     "featured": false,
-    "blurb": "A big, family-friendly resort gala followed by a beach party for the grown-ups."
+    "blurb": "A big, family-friendly resort gala followed by a beach party for the grown-ups.",
+    "phone": "+62 361 771 906",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "mulia-bali-nye",
-    "name": "The Mulia New Year's Eve",
+    "name": "Mulia Bali: A Night in Elysium",
     "venue": "The Mulia, Mulia Resort & Villas",
     "suburb": "Nusa Dua",
     "area": "Nusa Dua",
@@ -906,18 +1001,22 @@
       "family"
     ],
     "price_from": null,
-    "price_text": "Price on request. 2025 had two seatings; 2026 TBC",
-    "time": "Two evening seatings",
+    "price_text": "Price on request; open to outside guests",
+    "time": "9:00pm – midnight, Grand Ballroom",
     "includes": [
-      "International buffets plus Mediterranean, Chinese and Japanese specialty dinners",
-      "Live performances and countdown",
-      "Beachfront resort setting"
+      "Live performances in the Grand Ballroom",
+      "Glamorous countdown to midnight",
+      "Signature-restaurant dinners beforehand",
+      "Special rates for in-house guests"
     ],
     "fireworks": "Nusa Dua beach displays",
     "age": "All ages",
-    "url": "https://www.themulia.com/bali/bali-dining-offers/new-years-eve-glamour",
+    "url": "https://www.themulia.com/bali/themulia/offer/new-years-eve-bali-2026",
     "featured": false,
-    "blurb": "Nusa Dua's most lavish resort runs several NYE dinners and a glamorous countdown. Enquire early."
+    "blurb": "Nusa Dua's most lavish resort runs several NYE dinners and a glamorous countdown. Enquire early.",
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
   },
   {
     "slug": "andaz-bali-nye-beach-party",
@@ -931,8 +1030,8 @@
       "family"
     ],
     "price_from": 230,
-    "price_text": "IDR 2,900,000++ non-alcoholic (about $230 AUD); IDR 3,510,000++ with alcohol",
-    "time": "From 7:00pm; countdown from 10:00pm",
+    "price_text": "IDR 2,900,000++ non-alcoholic (about $230 AUD); IDR 3,510,000++ with alcohol; countdown only IDR 1,500,000++",
+    "time": "Dinner 7:00pm – 10:00pm; countdown 10:00pm – 1:00am",
     "includes": [
       "Access to four dining outlets in the village square",
       "Beachfront countdown party",
@@ -942,7 +1041,10 @@
     "age": "All ages",
     "url": "https://www.hyatt.com/andaz/en-US/dpsaz-andaz-bali/dining/village-square",
     "featured": false,
-    "blurb": "A roaming dinner across Andaz's Balinese village-style restaurants, then a beach countdown with fireworks."
+    "blurb": "A roaming dinner across Andaz's Balinese village-style restaurants, then a beach countdown with fireworks.",
+    "phone": "+62 361 320 1234",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "hyatt-regency-bali-nye",
@@ -955,8 +1057,8 @@
       "family"
     ],
     "price_from": 200,
-    "price_text": "IDR 2,500,000++ non-alcoholic (about $200 AUD); IDR 3,110,000++ with alcohol",
-    "time": "From 7:00pm",
+    "price_text": "IDR 2,500,000++ non-alcoholic (about $200 AUD); IDR 3,110,000++ with alcohol; Pizzaria countdown only IDR 1,500,000++",
+    "time": "Buffet 7:00pm – 10:00pm; countdown 10:00pm – 1:00am",
     "includes": [
       "Buffet dinner",
       "Beachfront countdown",
@@ -966,7 +1068,10 @@
     "age": "All ages",
     "url": "https://www.hyatt.com/hyatt-regency/en-US/dpsbl-hyatt-regency-bali/omang-omang",
     "featured": false,
-    "blurb": "A relaxed family buffet on Sanur Beach, ending with a beachfront countdown and fireworks."
+    "blurb": "A relaxed family buffet on Sanur Beach, ending with a beachfront countdown and fireworks.",
+    "phone": "+62 361 281 234",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "meru-sanur-seaside-festive-symphony",
@@ -978,20 +1083,23 @@
       "gala",
       "dining"
     ],
-    "price_from": 280,
-    "price_text": "IDR 3,500,000++ (about $280 AUD) (2025 price, 2026 TBC)",
+    "price_from": 170,
+    "price_text": "Seaside NYE Dinner at Arunika IDR 2,100,000++ (about $170 AUD); Seaside Extravaganza concert price on request",
     "time": "From 7:00pm",
     "includes": [
-      "Grand buffet dinner",
-      "Orchestral concert (2025: Erwin Gutawa Orchestra and Indonesian guest stars)",
-      "Top 40 band and DJ",
-      "Fireworks show"
+      "Seven-course seaside dinner at Arunika",
+      "Seaside Extravaganza concert with Ari Lasso",
+      "Bali Beach Convention Center stage",
+      "Stay packages with event access"
     ],
     "fireworks": "Midnight fireworks on site",
     "age": "All ages",
     "url": "https://themerusanur.com/",
     "featured": false,
-    "blurb": "A full orchestral NYE concert and buffet on Sanur's beachfront, popular with Indonesian and international families."
+    "blurb": "A full orchestral NYE concert and buffet on Sanur's beachfront, popular with Indonesian and international families.",
+    "phone": "+62 361 201 2000",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "intercontinental-sanur-nye",
@@ -1018,7 +1126,10 @@
     "age": "All ages",
     "url": "https://balisanur.intercontinental.com/",
     "featured": false,
-    "blurb": "A masked buffet dinner, then a beach-pier countdown with fire dancers and fireworks."
+    "blurb": "A masked buffet dinner, then a beach-pier countdown with fire dancers and fireworks.",
+    "whatsapp": "+62 811 3800 6092",
+    "phone": "+62 361 620 1888",
+    "email": ""
   },
   {
     "slug": "aperitif-ubud-midnight-masquerade",
@@ -1030,8 +1141,8 @@
       "fine-dining",
       "dining"
     ],
-    "price_from": null,
-    "price_text": "TBA for 2026 (previous years about IDR 4,500,000 pp)",
+    "price_from": 360,
+    "price_text": "IDR 4,500,000++ (about $360 AUD)",
     "time": "From 6:00pm",
     "includes": [
       "Eight-course degustation by Chef Nic Vanderbeeken",
@@ -1043,7 +1154,10 @@
     "age": "Check with venue",
     "url": "https://www.aperitif.com/events/new-years-eve-dinner-bali/",
     "featured": false,
-    "blurb": "Ubud's grandest NYE dinner: eight courses, masks and live strings in a colonial-style dining room."
+    "blurb": "Ubud's grandest NYE dinner: eight courses, masks and live strings in a colonial-style dining room.",
+    "phone": "+62 361 971 777",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "embers-ubud-midnight-fire",
@@ -1068,7 +1182,10 @@
     "age": "All ages",
     "url": "https://www.embersubud.com/events/new-years-eve-dinner-ubud",
     "featured": false,
-    "blurb": "A wood-fired five-course dinner with live music into the new year, confirmed for 2026 at a fair Ubud price."
+    "blurb": "A wood-fired five-course dinner with live music into the new year, confirmed for 2026 at a fair Ubud price.",
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
   },
   {
     "slug": "cascades-ubud-nye-dinner",
@@ -1081,7 +1198,7 @@
       "family"
     ],
     "price_from": 200,
-    "price_text": "About IDR 2,500,000 (about $200 AUD) (TBC)",
+    "price_text": "IDR 2,500,000++ (about $200 AUD)",
     "time": "Evening (TBC)",
     "includes": [
       "Archipelago BBQ feast",
@@ -1093,7 +1210,10 @@
     "age": "All ages (check with venue)",
     "url": "https://www.cascadesbali.com/events/new-years-eve-dinner-at-cascades/",
     "featured": false,
-    "blurb": "An Indonesian BBQ feast with a Kecak fire dance above the jungle valley. A cultural alternative to a beach party."
+    "blurb": "An Indonesian BBQ feast with a Kecak fire dance above the jungle valley. A cultural alternative to a beach party.",
+    "phone": "+62 361 971 777",
+    "email": "",
+    "whatsapp": ""
   },
   {
     "slug": "copper-ubud-flame-festivities",
@@ -1106,20 +1226,23 @@
       "rooftop",
       "party"
     ],
-    "price_from": null,
-    "price_text": "TBA. 2025 BBQ was about IDR 950,000–1,450,000++",
+    "price_from": 75,
+    "price_text": "From IDR 950,000++ (about $75 AUD)",
     "time": "Dinner, then rooftop celebration from 10:00pm",
     "includes": [
-      "Rooftop live BBQ dinner",
-      "Free-flow buffet",
-      "DJ on the rooftop",
-      "Jungle and town views"
+      "Five-course curated menu",
+      "Live DJ set",
+      "Rooftop countdown",
+      "Walkable from central Ubud"
     ],
     "fireworks": "Views of Ubud displays",
     "age": "Check with venue",
     "url": "https://www.copperubud.com/",
     "featured": false,
-    "blurb": "A smoky rooftop BBQ in central Ubud with a DJ for the countdown. Easy to walk to from most Ubud stays."
+    "blurb": "A smoky rooftop BBQ in central Ubud with a DJ for the countdown. Easy to walk to from most Ubud stays.",
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
   },
   {
     "slug": "como-shambhala-nye-dinner",
@@ -1131,19 +1254,992 @@
       "dining",
       "family"
     ],
-    "price_from": 120,
-    "price_text": "IDR 1,500,000++ adults (about $120 AUD); kids IDR 750,000++ (2025 prices, 2026 TBC)",
-    "time": "From 6:30pm",
+    "price_from": 130,
+    "price_text": "Megibung dinner IDR 1,650,000++ (about $130 AUD)",
+    "time": "Performances from 6:30pm; dinner from 7:30pm",
     "includes": [
-      "Traditional Balinese and Indonesian cuisine",
-      "Kecak dance performance",
-      "Nasi kuning ceremony",
-      "New Year's Day melukat water purification and offering class (extra)"
+      "Megibung communal feast at Kudus House",
+      "Balinese dance and gamelan at the amphitheatre",
+      "Jungle setting"
     ],
     "fireworks": "Not advertised",
     "age": "All ages",
     "url": "https://www.comohotels.com/",
     "featured": false,
-    "blurb": "A culturally rich, peaceful NYE in the jungle with Kecak dance. Perfect if you want to start 2027 with a blessing, not a hangover."
+    "blurb": "A culturally rich, peaceful NYE in the jungle with Kecak dance. Perfect if you want to start 2027 with a blessing, not a hangover.",
+    "phone": "+62 361 978 888",
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "luna-beach-club-nye-latmun",
+    "name": "Luna Beach Club NYE with Latmun",
+    "venue": "Luna Beach Club, Nuanu Creative City",
+    "suburb": "Nyanyi",
+    "area": "Canggu",
+    "categories": [
+      "party",
+      "beach-club",
+      "budget"
+    ],
+    "price_from": 20,
+    "price_text": "Early bird IDR 257,500 (about $20 AUD)",
+    "time": "From 4:00pm until late",
+    "includes": [
+      "Latmun on the main stage with Fabio Neural, Daniel Aguilar, Saul Bliss and Robbie V",
+      "Nukier at Utopia Cave & Pool Club",
+      "The Bardogs at Luna Beer Garden",
+      "Fire shows and fireworks over the ocean"
+    ],
+    "fireworks": "Fireworks over the ocean",
+    "age": "Check with venue",
+    "url": "https://megatix.co.id/events/luna-beach-clubs-nye-2026",
+    "blurb": "Three stages at Nuanu's beach club with UK house star Latmun, for one of the cheapest big NYE tickets in Bali.",
+    "featured": false,
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
+  },
+  {
+    "slug": "desa-kitsune-nye-ame",
+    "name": "Desa Kitsuné NYE with Âme (DJ)",
+    "venue": "Desa Kitsuné, The Garden",
+    "suburb": "Canggu",
+    "area": "Canggu",
+    "categories": [
+      "party"
+    ],
+    "price_from": 65,
+    "price_text": "From IDR 800,000 (about $65 AUD); tables by WhatsApp",
+    "time": "Doors 8:00pm until past midnight",
+    "includes": [
+      "Âme DJ set in The Garden",
+      "Savaya Group's Canggu venue",
+      "VIP table and bottle service"
+    ],
+    "fireworks": "Not advertised",
+    "age": "21+",
+    "url": "https://desakitsune.com/",
+    "whatsapp": "+62 811 3099 0800",
+    "blurb": "Innervisions co-founder Âme plays Savaya's Canggu garden club. A stylish, smaller alternative to the beach megaparties.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "zumana-nye-francis-mercier",
+    "name": "Zumana NYE: Francis Mercier presents SOLÈY",
+    "venue": "Zumana Bali, Sunset Bay Kuta",
+    "suburb": "Kuta",
+    "area": "Kuta & Legian",
+    "categories": [
+      "party",
+      "beach-club"
+    ],
+    "price_from": 80,
+    "price_text": "GA IDR 1,000,000 (about $80 AUD); VIP tables on request",
+    "time": "Golden hour until late",
+    "includes": [
+      "Francis Mercier presents SOLÈY",
+      "Afro house from sunset",
+      "Upscale beach-chic dress code",
+      "VIP tables"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://megatix.co.id/events/nye-francis-mercier",
+    "whatsapp": "+62 811 3011 0111",
+    "blurb": "Afro house star Francis Mercier brings his SOLÈY show to Savaya Group's new beach club on Sunset Bay, Kuta.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "old-mans-dirty-ol-nye",
+    "name": "Old Man's: Dirty Ol' NYE",
+    "venue": "Old Man's, Jl. Pantai Batu Bolong",
+    "suburb": "Batu Bolong",
+    "area": "Canggu",
+    "categories": [
+      "party",
+      "budget"
+    ],
+    "price_from": 30,
+    "price_text": "IDR 400,000 (about $30 AUD)",
+    "time": "Evening until 4:00am",
+    "includes": [
+      "DJs Lalu, Dan Cook, Dynan and Blucks",
+      "Canggu's classic surf bar",
+      "Party until 4am"
+    ],
+    "fireworks": "Batu Bolong beach fireworks nearby",
+    "age": "18+",
+    "url": "https://megatix.co.id/events/dirty-ol-nye-at-old-mans",
+    "phone": "+62 361 846 9158",
+    "blurb": "Canggu's rowdy surf bar does a cheap, loud NYE that runs until 4am, steps from Batu Bolong Beach.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "la-favela-nye",
+    "name": "La Favela New Year's Eve",
+    "venue": "La Favela, Jl. Kayu Aya",
+    "suburb": "Seminyak",
+    "area": "Seminyak",
+    "categories": [
+      "party",
+      "budget"
+    ],
+    "price_from": 40,
+    "price_text": "IDR 500,000 (about $40 AUD)",
+    "time": "9:00pm until late",
+    "includes": [
+      "Seminyak's jungle-themed club",
+      "DJs across multiple rooms",
+      "Countdown party"
+    ],
+    "fireworks": "Not advertised",
+    "age": "18+",
+    "url": "https://lafavelabali.com/la-favela-bali-new-years-eve-2027/",
+    "whatsapp": "+62 818 0210 0010",
+    "blurb": "Seminyak's eclectic jungle club, a good-value late-night NYE on Eat Street.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "secana-countdown-in-the-clouds",
+    "name": "Secana Rooftop: Countdown in the Clouds",
+    "venue": "Secana Rooftop, Secana Beachtown",
+    "suburb": "Berawa",
+    "area": "Canggu",
+    "categories": [
+      "party",
+      "rooftop",
+      "free"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry; food and drinks extra; free-flow package from 7pm",
+    "time": "From 6:00pm",
+    "includes": [
+      "Free-entry rooftop countdown",
+      "Views over Berawa's beach club fireworks",
+      "Free-flow drinks package"
+    ],
+    "fireworks": "Views of Berawa fireworks",
+    "age": "Check with venue",
+    "url": "https://thehoneycombers.com/bali/new-years-eve-bali-whats-on/",
+    "whatsapp": "+62 811 392 814",
+    "blurb": "A free rooftop countdown overlooking Berawa, so you can watch FINNS and Atlas fireworks without a festival ticket.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "hotel-tugu-island-of-dreams",
+    "name": "Hotel Tugu: Island of Dreams NYE",
+    "venue": "Hotel Tugu Bali, Batu Bolong",
+    "suburb": "Batu Bolong",
+    "area": "Canggu",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 65,
+    "price_text": "Event only IDR 800,000 (about $65 AUD); with canapés 1,000,000; with dinner 1,600,000; all-in 1,800,000",
+    "time": "From 7:00pm",
+    "includes": [
+      "Ritual Frequencies, Saea, Sofyan (sax) and Maha Mantra",
+      "Optional four-course dinner",
+      "All-white dress code with headpieces",
+      "Heritage hotel setting on Batu Bolong Beach"
+    ],
+    "fireworks": "Beachfront fireworks nearby",
+    "age": "Check with venue",
+    "url": "https://megatix.co.id/events/a-heavenly-new-years-celebration",
+    "whatsapp": "+62 813 3702 0904",
+    "blurb": "An all-white, art-filled NYE at Canggu's heritage hotel, with live sax and an optional dinner.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "regent-bali-canggu-countdown",
+    "name": "The Regent Countdown",
+    "venue": "Beach House, Regent Bali Canggu",
+    "suburb": "Canggu",
+    "area": "Canggu",
+    "categories": [
+      "party",
+      "dining",
+      "beach-club"
+    ],
+    "price_from": null,
+    "price_text": "Ticketed; tables and bottle service; price on request",
+    "time": "8:00pm – 2:00am",
+    "includes": [
+      "DJs, sax and a singing violinist",
+      "Dinner-at-Sazón package",
+      "12-seat omakase at The Curing Room",
+      "Midnight fireworks"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "Check with venue",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "phone": "+62 361 201 9999",
+    "blurb": "Canggu's newest luxury resort throws a beachfront countdown with live strings and sax.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "sardine-gates-of-bali-nye",
+    "name": "Sardine NYE with Gates of Bali",
+    "venue": "Sardine, Jl. Petitenget",
+    "suburb": "Seminyak",
+    "area": "Seminyak",
+    "categories": [
+      "dining",
+      "party",
+      "fine-dining"
+    ],
+    "price_from": 190,
+    "price_text": "Five-course IDR 2,400,000++ incl. after-party (about $190 AUD); premium IDR 3,950,000++ with Champagne",
+    "time": "Dinner, then after-party",
+    "includes": [
+      "Five-course dinner over the rice fields",
+      "After-party by Gates of Bali",
+      "International DJs, dance acts and laser mapping",
+      "Premium seating with Champagne"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 877 0014 1000",
+    "blurb": "A seafood degustation that turns into a Gates of Bali party with lasers and dancers.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "saltlick-kudeta-nye-dinner",
+    "name": "SALTLICK NYE Dinner",
+    "venue": "SALTLICK at KU DE TA",
+    "suburb": "Seminyak",
+    "area": "Seminyak",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 120,
+    "price_text": "6–8pm minimum spend IDR 1,500,000++ (about $120 AUD); 8:30pm–close IDR 2,750,000++ incl. KU DE TA entry",
+    "time": "Two sittings: 6:00pm and 8:30pm",
+    "includes": [
+      "Dry-aged steak dinner",
+      "Champagne",
+      "Late sitting includes KU DE TA party entry",
+      "Fireworks view"
+    ],
+    "fireworks": "KU DE TA fireworks",
+    "age": "Check with venue",
+    "url": "https://saltlickbali.com/",
+    "whatsapp": "+62 822 4797 2138",
+    "blurb": "Dry-aged steaks upstairs at KU DE TA, with the late sitting rolling straight into the beach party.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "da-maria-nye",
+    "name": "Da Maria New Year's Eve",
+    "venue": "Da Maria, Jl. Petitenget",
+    "suburb": "Seminyak",
+    "area": "Seminyak",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 80,
+    "price_text": "Italo set menu IDR 1,000,000++ (about $80 AUD), built for two to share",
+    "time": "Tables from 5:00pm",
+    "includes": [
+      "Italian set menu",
+      "Live jazz by Michael Setiawan",
+      "Party atmosphere into midnight"
+    ],
+    "fireworks": "Not advertised",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/damaria/da-maria-new-years-eve-2026-6220291581001728",
+    "blurb": "Seminyak's buzzy Italian does a jazz-backed set menu that turns into a party.",
+    "featured": false,
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
+  },
+  {
+    "slug": "montigo-seminyak-nye",
+    "name": "Montigo Resorts Seminyak NYE Dinner & Countdown",
+    "venue": "Montigo Resorts Seminyak",
+    "suburb": "Seminyak",
+    "area": "Seminyak",
+    "categories": [
+      "dining",
+      "family",
+      "budget"
+    ],
+    "price_from": 70,
+    "price_text": "IDR 850,000 nett (about $70 AUD)",
+    "time": "Evening until midnight",
+    "includes": [
+      "International buffet with live cooking",
+      "Balinese dance and fire dance",
+      "Live music and DJ",
+      "Countdown"
+    ],
+    "fireworks": "Check with venue",
+    "age": "All ages",
+    "url": "https://seminyak.montigoresorts.com/offers/new-year-eve-dinner",
+    "blurb": "One of Seminyak's best-value resort NYEs: buffet, fire dance and a countdown for a nett price.",
+    "featured": false,
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
+  },
+  {
+    "slug": "alila-seminyak-nye",
+    "name": "Alila Seminyak NYE Gala & Beach Bar Countdown",
+    "venue": "Alila Seminyak",
+    "suburb": "Seminyak",
+    "area": "Seminyak",
+    "categories": [
+      "dining",
+      "party",
+      "gala"
+    ],
+    "price_from": null,
+    "price_text": "Price on request",
+    "time": "Seasalt gala 5:00pm – midnight; Beach Bar countdown from 8:00pm",
+    "includes": [
+      "Seasalt seafood gala buffet",
+      "Beach Bar countdown with DJs and bands",
+      "Food and drink stalls",
+      "Fireworks"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 811 386 7544",
+    "phone": "+62 361 302 3800",
+    "blurb": "A seafood gala at Seasalt, then a beachfront countdown on Seminyak's quieter northern stretch.",
+    "featured": false,
+    "email": ""
+  },
+  {
+    "slug": "sheraton-kuta-nye",
+    "name": "Sheraton Kuta NYE Dinners & Countdown",
+    "venue": "Sheraton Bali Kuta Resort",
+    "suburb": "Kuta",
+    "area": "Kuta & Legian",
+    "categories": [
+      "dining",
+      "family",
+      "rooftop"
+    ],
+    "price_from": 75,
+    "price_text": "Bene La Dolce Vita IDR 950,000++ (about $75 AUD); Daily Social gala IDR 1,250,000++; lounge packages IDR 2,500,000 – 5,000,000++",
+    "time": "Dinners 6:00pm – 10:00pm; countdown 8:00pm – 1:00am",
+    "includes": [
+      "Italian four-course at Bene with wine",
+      "Gala dinner at Daily Social with live trio",
+      "Countdown at &More, Sundowner Rooftop and Bene",
+      "Kids 5–11 IDR 400,000++ at Bene"
+    ],
+    "fireworks": "Kuta Beach fireworks",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 811 3800 1188",
+    "blurb": "Dinner and a rooftop countdown right on Kuta Beach, an easy family pick near the airport.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "four-points-kuta-nye",
+    "name": "Four Points Kuta NYE Buffet & Rooftop Countdown",
+    "venue": "Four Points by Sheraton Bali, Kuta",
+    "suburb": "Kuta",
+    "area": "Kuta & Legian",
+    "categories": [
+      "dining",
+      "budget",
+      "rooftop",
+      "family"
+    ],
+    "price_from": 45,
+    "price_text": "IDR 550,000 nett (about $45 AUD); 12 and under half price; 20% off until 28 Dec",
+    "time": "Buffet 6:00pm – 10:00pm; rooftop countdown 9:00pm – 1:00am",
+    "includes": [
+      "Arterie buffet dinner",
+      "Live acoustic, fire dance and drag shows",
+      "Soirèe rooftop countdown with DJ and games"
+    ],
+    "fireworks": "Check with venue",
+    "age": "All ages",
+    "url": "https://whatsnewindonesia.com/bali/best-new-year-brunch-and-dinner-deals-in-bali",
+    "phone": "+62 361 849 6606",
+    "blurb": "One of the cheapest NYE buffets in Kuta, with drag and fire shows then a rooftop countdown.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "trans-resort-nye",
+    "name": "The Trans Resort NYE Buffet & Rooftop Countdown",
+    "venue": "The Trans Resort Bali",
+    "suburb": "Seminyak",
+    "area": "Seminyak",
+    "categories": [
+      "dining",
+      "family",
+      "rooftop"
+    ],
+    "price_from": 105,
+    "price_text": "IDR 1,300,000++ (about $105 AUD); kids IDR 350,000++; 20% early bird until 15 Dec",
+    "time": "Buffet 7:00pm – 10:30pm; rooftop countdown from 11:00pm",
+    "includes": [
+      "Nusantara buffet",
+      "Kids' corner",
+      "Countdown at The 18th Rooftop"
+    ],
+    "fireworks": "Rooftop fireworks views",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 811 3820 1212",
+    "blurb": "A family buffet then a countdown on one of Seminyak's highest rooftops.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "le-bleu-k-club-nusa-dua-nye",
+    "name": "Le Bleu by K Club NYE",
+    "venue": "Le Bleu by K Club",
+    "suburb": "Nusa Dua",
+    "area": "Nusa Dua",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 190,
+    "price_text": "Standard set IDR 2,400,000++ (about $190 AUD); premium front-row IDR 3,950,000++",
+    "time": "Two seatings from 6:00pm",
+    "includes": [
+      "Beachfront set menu",
+      "First seating includes a bottle of sparkling wine",
+      "Countdown with DJ, sax and LED water drums"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 818 0222 1888",
+    "blurb": "A beachfront set menu in Nusa Dua with an LED water-drum countdown.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "ritz-carlton-bali-nye",
+    "name": "The Ritz-Carlton Bali NYE",
+    "venue": "The Ritz-Carlton Bali",
+    "suburb": "Nusa Dua",
+    "area": "Nusa Dua",
+    "categories": [
+      "dining",
+      "gala",
+      "family"
+    ],
+    "price_from": 130,
+    "price_text": "Bejana buffet from IDR 1,600,000++ (about $130 AUD); Beach Grill five-course from IDR 2,200,000++; countdown from IDR 900,000++",
+    "time": "Dinners 6:00pm – 10:30pm; countdown after",
+    "includes": [
+      "Five-course dinner at The Beach Grill",
+      "Indonesian buffet at Bejana",
+      "Senses buffet",
+      "Countdown celebration"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 821 4465 5057",
+    "blurb": "Three dinners and a separate countdown ticket at Nusa Dua's clifftop-and-beach Ritz.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "grand-hyatt-bali-nye",
+    "name": "Grand Hyatt Bali Grand NYE Gala",
+    "venue": "Grand Hyatt Bali",
+    "suburb": "Nusa Dua",
+    "area": "Nusa Dua",
+    "categories": [
+      "gala",
+      "family",
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Price on request",
+    "time": "Evening",
+    "includes": [
+      "Grand NYE Gala in the Grand Ballroom",
+      "Buffet and entertainment",
+      "Beachfront DJ party",
+      "Fireworks"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "All ages",
+    "url": "https://whatsnewindonesia.com/bali/best-new-year-brunch-and-dinner-deals-in-bali",
+    "phone": "+62 361 771 234",
+    "blurb": "A ballroom gala then a beachfront DJ party with fireworks at one of Nusa Dua's biggest resorts.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "intercontinental-jimbaran-nye",
+    "name": "InterContinental Bali NYE Dinners & Light of Joy",
+    "venue": "InterContinental Bali Resort",
+    "suburb": "Jimbaran",
+    "area": "Jimbaran",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 65,
+    "price_text": "Dinners from IDR 799,000++ food only (about $65 AUD) to IDR 2,550,000++; under 6 free, 7–12 half price",
+    "time": "Evening; fireworks countdown at midnight",
+    "includes": [
+      "Notte di Festa at Bella Cucina",
+      "Rasa Nusantara buffet",
+      "Japanese dinners at KO",
+      "Last Sunset Soirée at Sunset Beach Bar",
+      "Light of Joy fireworks countdown"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 811 3820 8768",
+    "blurb": "Five dinner choices on Jimbaran Bay with kids under 6 free and a fireworks countdown.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "movenpick-jimbaran-nye",
+    "name": "Mövenpick Jimbaran Cielo de Colores NYE",
+    "venue": "Mövenpick Resort & Spa Jimbaran",
+    "suburb": "Jimbaran",
+    "area": "Jimbaran",
+    "categories": [
+      "dining",
+      "family",
+      "party"
+    ],
+    "price_from": 95,
+    "price_text": "Adriana set menu IDR 1,200,000++ (about $95 AUD), free-flow +650,000++; family buffet IDR 1,300,000++; lounge countdown free",
+    "time": "Buffet 7:00pm – 10:30pm; Adriana 7:00pm – 1:00am",
+    "includes": [
+      "Latin set menu with band, salsa and DJ at Adriana (16+)",
+      "Anarasa family buffet",
+      "Free-entry Katha Lounge countdown with pyrotechnics"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "Adriana 16+; buffet all ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 811 3891 938",
+    "blurb": "A salsa-and-fireworks Latin night or a family buffet, plus a free lounge countdown.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "radisson-blu-uluwatu-nye",
+    "name": "Radisson Blu Uluwatu Golden Horizon NYE",
+    "venue": "Radisson Blu Bali Uluwatu",
+    "suburb": "Pecatu",
+    "area": "Uluwatu & Bukit",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 150,
+    "price_text": "IDR 1,850,000++ (about $150 AUD); kids 6–12 IDR 925,000++; under 6 free",
+    "time": "8:00pm – 2:00am",
+    "includes": [
+      "Golden Horizon dinner",
+      "DJ, dancers and magician",
+      "Fireworks"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "All ages",
+    "url": "https://whatsnewindonesia.com/bali/best-new-year-brunch-and-dinner-deals-in-bali",
+    "phone": "+62 361 300 8888",
+    "blurb": "A family dinner with a magician and fireworks that runs until 2am in Uluwatu.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "umana-midnight-at-melasti",
+    "name": "Umana Bali: Midnight at Melasti",
+    "venue": "Uma Beach House & Oliverra, Umana Bali",
+    "suburb": "Ungasan",
+    "area": "Uluwatu & Bukit",
+    "categories": [
+      "party",
+      "beach-club",
+      "fine-dining"
+    ],
+    "price_from": 185,
+    "price_text": "Oliverra degustation from IDR 2,330,000++ (about $185 AUD); beach party price on request; in-villa countdown IDR 8,500,000++ per couple",
+    "time": "Beach party from 4:00pm; dinner 5:00pm – 11:00pm",
+    "includes": [
+      "DJs and beachfront countdown at Uma Beach House",
+      "Oliverra degustation with live quartet",
+      "Private in-villa countdown option",
+      "Midnight fireworks"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "Check with venue",
+    "url": "https://www.balifoodandtravel.com/new-years-eve-in-bali-2026/",
+    "phone": "+62 361 300 7000",
+    "blurb": "A beach party on Melasti's white sand plus a clifftop degustation at the LXR resort.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "alila-villas-uluwatu-nye",
+    "name": "Alila Villas Uluwatu NYE",
+    "venue": "Alila Villas Uluwatu",
+    "suburb": "Pecatu",
+    "area": "Uluwatu & Bukit",
+    "categories": [
+      "fine-dining",
+      "clifftop"
+    ],
+    "price_from": null,
+    "price_text": "Price on request",
+    "time": "Evening; countdown at Sunset Cabana Bar",
+    "includes": [
+      "CIRE NYE gala dinner",
+      "Nusantara & Asia dinner at The Warung",
+      "Sunset Cabana countdown with DJ and live sax",
+      "Fireworks"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "Check with venue",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 811 3855 729",
+    "blurb": "A clifftop gala at CIRE, then a cabana-bar countdown with sax over the ocean.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "akar-ubud-nye",
+    "name": "Akar Ubud NYE Set Dinner",
+    "venue": "Akar Ubud (K Club)",
+    "suburb": "Ubud",
+    "area": "Ubud",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 190,
+    "price_text": "Special set IDR 2,400,000++ (about $190 AUD); exclusive set IDR 3,950,000++; wine pairing extra",
+    "time": "From 5:30pm; after-party from 12:30am",
+    "includes": [
+      "Set dinner",
+      "Midnight fireworks",
+      "After-party"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "Check with venue",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 877 0019 1000",
+    "blurb": "A jungle-edge set dinner in Ubud with fireworks and an after-party.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "jungle-club-ubud-odyssey-nye",
+    "name": "The Jungle Club Ubud x ODYSSEY NYE",
+    "venue": "The Jungle Club Ubud",
+    "suburb": "Ubud",
+    "area": "Ubud",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Megatix; tables by WhatsApp",
+    "time": "4:00pm – 2:00am",
+    "includes": [
+      "Alexey Izotov, Anturage and Dibi Dabo",
+      "Open-air jungle party",
+      "R&B, hip-hop, Afro and Caribbean room"
+    ],
+    "fireworks": "Check with venue",
+    "age": "18+",
+    "url": "https://megatix.co.id/events/nye-the-jungle-club-x-odyssey",
+    "whatsapp": "+62 812 2220 1688",
+    "blurb": "Ubud's biggest NYE party: an open-air jungle rave with melodic house headliners.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "anantara-ubud-nye",
+    "name": "Anantara Ubud NYE Dinner & Kecak Countdown",
+    "venue": "Anantara Ubud Bali Resort",
+    "suburb": "Payangan",
+    "area": "Ubud",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 155,
+    "price_text": "Kirana buffet IDR 1,950,000++; Amerta set dinner IDR 1,975,000++ (about $155 AUD); kids 4–11 half price; 10% off by 20 Dec",
+    "time": "Dinner from 7:00pm; countdown cocktails 9:00pm – 1:00am",
+    "includes": [
+      "Global Flavours buffet or Amerta set dinner",
+      "Kecak dance",
+      "Countdown cocktails"
+    ],
+    "fireworks": "Check with venue",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "phone": "+62 361 201 7888",
+    "blurb": "A jungle-valley dinner then a Kecak-dance countdown north of Ubud.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "padma-ubud-nye",
+    "name": "Padma Resort Ubud 2027 Countdown",
+    "venue": "Padma Resort Ubud",
+    "suburb": "Payangan",
+    "area": "Ubud",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 125,
+    "price_text": "Pool Café IDR 1,550,000+ food only (about $125 AUD) or 2,150,000+ free-flow; The Puhu IDR 1,950,000+ / 2,550,000+",
+    "time": "Dinners 6:30pm – 9:30pm; countdown 10:00pm – 1:00am",
+    "includes": [
+      "Festive dinner at The Puhu or The Pool Café",
+      "DJ and fire dance",
+      "Fireworks over the valley"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "All ages",
+    "url": "https://whatsnewindonesia.com/bali/best-new-year-brunch-and-dinner-deals-in-bali",
+    "phone": "+62 361 301 1111",
+    "blurb": "A family dinner and fireworks over the jungle at Padma's hilltop Ubud resort.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "four-seasons-sayan-nye",
+    "name": "Four Seasons Sayan NYE",
+    "venue": "Four Seasons Resort Bali at Sayan",
+    "suburb": "Sayan",
+    "area": "Ubud",
+    "categories": [
+      "fine-dining",
+      "dining"
+    ],
+    "price_from": 205,
+    "price_text": "Riverside six-course IDR 2,550,000++ (about $205 AUD); Ayung Terrace buffet IDR 3,750,000++",
+    "time": "Seatings 6:00pm or 8:30pm; Jati Bar countdown 11:00pm – 1:00am",
+    "includes": [
+      "Six-course riverside dinner",
+      "Ayung Terrace buffet",
+      "Midnight Magic countdown at Jati Bar"
+    ],
+    "fireworks": "Check with venue",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "phone": "+62 361 201 9000",
+    "blurb": "A riverside dinner in the Ayung valley, then a small countdown at the resort's lotus-pond bar.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "mandapa-nye",
+    "name": "Mandapa NYE Dinners",
+    "venue": "Mandapa, a Ritz-Carlton Reserve",
+    "suburb": "Kedewatan",
+    "area": "Ubud",
+    "categories": [
+      "fine-dining"
+    ],
+    "price_from": 225,
+    "price_text": "Sawah Terrace IDR 2,800,000++ (about $225 AUD); KUBU nine-course IDR 4,200,000++",
+    "time": "Cocktails 6:30pm; dinner 8:00pm – 10:30pm",
+    "includes": [
+      "Temple Lawn cocktails",
+      "Dinner at Sawah Terrace or KUBU",
+      "Champagne countdown at The Pool Bar"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "phone": "+62 361 479 2777",
+    "blurb": "A nine-course dinner in a riverside bamboo cocoon, then Champagne by the pool.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "hoshinoya-bali-nye",
+    "name": "HOSHINOYA Bali NYE Dinner",
+    "venue": "HOSHINOYA Bali",
+    "suburb": "Ubud",
+    "area": "Ubud",
+    "categories": [
+      "fine-dining"
+    ],
+    "price_from": 130,
+    "price_text": "IDR 1,600,000++ (about $130 AUD); reservations required",
+    "time": "Dinner 6:00pm – 8:00pm; Janger dance 9:00pm",
+    "includes": [
+      "Festive dinner",
+      "Janger dance",
+      "Toshikoshi soba"
+    ],
+    "fireworks": "Not advertised",
+    "age": "Check with venue",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "whatsapp": "+62 878 7511 0511",
+    "blurb": "A Japanese-Balinese NYE with Janger dance and year-crossing soba.",
+    "featured": false,
+    "email": "",
+    "phone": ""
+  },
+  {
+    "slug": "kimpton-suntaya-silent-countdown",
+    "name": "Kimpton Suntaya Silent Countdown",
+    "venue": "Kimpton Suntaya Ubud",
+    "suburb": "Ubud",
+    "area": "Ubud",
+    "categories": [
+      "dining",
+      "free"
+    ],
+    "price_from": 0,
+    "price_text": "Countdown free; dinners IDR 1,000,000 – 2,250,000 incl. water and soft drinks",
+    "time": "Dinners 7:00pm; Silent Countdown 11:00pm",
+    "includes": [
+      "Free silent-disco countdown in the amphitheatre",
+      "Shaku, Imamura omakase or Cascara dinner"
+    ],
+    "fireworks": "Not advertised",
+    "age": "All ages",
+    "url": "https://www.nowbali.co.id/new-years-eve-in-bali/",
+    "phone": "+62 361 201 0888",
+    "blurb": "A free headphone-party countdown in Ubud, with optional dinners beforehand.",
+    "featured": false,
+    "email": "",
+    "whatsapp": ""
+  },
+  {
+    "slug": "kappa-senses-ubud-lumiere",
+    "name": "Kappa Senses Ubud: Lumière",
+    "venue": "Kappa Senses Ubud",
+    "suburb": "Ubud",
+    "area": "Ubud",
+    "categories": [
+      "gala",
+      "dining"
+    ],
+    "price_from": 180,
+    "price_text": "IDR 2,250,000 (about $180 AUD)",
+    "time": "Evening",
+    "includes": [
+      "Four-course gala dinner",
+      "Live music and DJ sets",
+      "Midnight fireworks"
+    ],
+    "fireworks": "Midnight fireworks on site",
+    "age": "Check with venue",
+    "url": "https://ubud.kappasenses.com/offers?pg=a-celebration-of-light&lng=en",
+    "blurb": "A 'celebration of light' gala in Ubud with live music and fireworks.",
+    "featured": false,
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
+  },
+  {
+    "slug": "bali-mandira-nye",
+    "name": "Bali Mandira Beach Resort NYE",
+    "venue": "Bali Mandira Beach Resort",
+    "suburb": "Legian",
+    "area": "Kuta & Legian",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 120,
+    "price_text": "IDR 1,500,000 (about $120 AUD)",
+    "time": "Dinner, then countdown party",
+    "includes": [
+      "Five-course epicurean dinner",
+      "Live music and dancing",
+      "Countdown party"
+    ],
+    "fireworks": "Legian Beach fireworks",
+    "age": "All ages",
+    "url": "https://balimandira.com/christmas-and-new-year-celebrations-2026/",
+    "blurb": "A five-course dinner and countdown on Legian Beach.",
+    "featured": false,
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
+  },
+  {
+    "slug": "sunset-point-amed-nye",
+    "name": "Sunset Point Amed NYE",
+    "venue": "Sunset Point, Amed",
+    "suburb": "Amed",
+    "area": "East Bali",
+    "categories": [
+      "party",
+      "family",
+      "budget"
+    ],
+    "price_from": 25,
+    "price_text": "Adults IDR 300,000 incl. a drink (about $25 AUD); kids IDR 150,000",
+    "time": "10:00am – 2:00am",
+    "includes": [
+      "Live local band, DJ and sax",
+      "LED water drummers",
+      "Clifftop views over Amed",
+      "Kid-friendly"
+    ],
+    "fireworks": "Check with venue",
+    "age": "All ages",
+    "url": "https://www.instagram.com/p/Df4YmloD713/",
+    "blurb": "A laid-back clifftop party on the east coast, far from the south Bali crowds.",
+    "featured": false,
+    "email": "",
+    "whatsapp": "",
+    "phone": ""
   }
 ]

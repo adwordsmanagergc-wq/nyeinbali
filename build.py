@@ -9,6 +9,7 @@ Prices: each listing's `price_text` shows the venue's published price in IDR. `p
 approximate AUD figure (about IDR 12,500 = $1 AUD) so the budget filter and sorting work.
 """
 import json
+from urllib.parse import quote
 import re
 import shutil
 from datetime import date
@@ -553,6 +554,22 @@ def page_category(c):
     )
 
 
+def contact_html(e):
+    rows = []
+    if e.get("whatsapp"):
+        num = "".join(c for c in e["whatsapp"] if c.isdigit())
+        msg = quote(f"Hi, I found your New Year's Eve {Y} event on NYE in Bali and would like to book.")
+        rows.append(f'<a class="btn btn-ghost btn-sm" style="width:100%;justify-content:center;margin-top:10px" href="https://wa.me/{num}?text={msg}" target="_blank" rel="noopener">WhatsApp {escape(e["whatsapp"])}</a>')
+    if e.get("email"):
+        rows.append(f'<a class="btn btn-ghost btn-sm" style="width:100%;justify-content:center;margin-top:10px" href="mailto:{escape(e["email"])}?subject={quote("New Year\'s Eve " + str(Y) + " booking")}">Email {escape(e["email"])}</a>')
+    if e.get("phone"):
+        tel = "+" + "".join(c for c in e["phone"] if c.isdigit())
+        rows.append(f'<a class="btn btn-ghost btn-sm" style="width:100%;justify-content:center;margin-top:10px" href="tel:{tel}">Call {escape(e["phone"])}</a>')
+    if not rows:
+        return ""
+    return '<div style="margin-top:18px"><b>Contact the venue</b>' + "".join(rows) + "</div>"
+
+
 def page_event(e):
     path = f"/events/{e['slug']}/"
     inc = "".join(f"<li>{escape(x)}</li>" for x in e["includes"])
@@ -580,7 +597,9 @@ def page_event(e):
             "@type": "Place", "name": e["venue"],
             "address": {"@type": "PostalAddress", "addressLocality": e["suburb"], "addressRegion": "Bali", "addressCountry": "ID"},
         },
-        "organizer": {"@type": "Organization", "name": e["venue"].split(",")[0], "url": e["url"]},
+        "organizer": {k: v for k, v in {"@type": "Organization", "name": e["venue"].split(",")[0], "url": e["url"],
+                      "email": e.get("email") or None,
+                      "telephone": e.get("whatsapp") or e.get("phone") or None}.items() if v},
         "offers": offer,
     }
     venue_short = e["venue"].split(",")[0]
@@ -606,6 +625,7 @@ def page_event(e):
 <dl><dt>Date</dt><dd>Thursday 31 December {Y}</dd><dt>Time</dt><dd>{escape(e['time'])}</dd>
 <dt>Where</dt><dd>{escape(e['venue'])}</dd><dt>Fireworks</dt><dd>🎆 {escape(e['fireworks'])}</dd><dt>Age</dt><dd>{escape(e['age'])}</dd></dl>
 <a class="btn btn-primary" style="width:100%;justify-content:center" href="{e['url']}" target="_blank" rel="noopener sponsored">Book with the venue →</a>
+{contact_html(e)}
 <div style="margin-top:20px">{countdown(mini=True)}</div>
 </aside>
 </div></section>
